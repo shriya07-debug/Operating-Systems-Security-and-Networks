@@ -2,7 +2,7 @@
 
 This directory contains my Linux lab assignments related to processes and functions using C programming.
 
-## Lab 5: Processes and Functions
+## Lab 5,6, and 7: Processes and Functions
 
 ### 1. Processes
 A process is a program that is currently being executed by the operating system.
